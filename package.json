@@ -10,7 +10,7 @@
     "@tauri-apps/cli": "^2"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.10.1",
+    "@tauri-apps/api": "^2.11.0",
     "@tauri-apps/plugin-notification": "^2.3.3",
     "@tauri-apps/plugin-positioner": "^2.3.1",
     "@tauri-apps/plugin-sql": "^2.3.2"
